@@ -1,0 +1,2 @@
+# Battery Manager Application
+Welcome to the **Battery Manager Application**! This application is designed to help robotics teams manage their batteries efficiently by tracking their status, usage, and maintenance cycles. It uses barcode scanning, manual entry, and a web interface to provide real-time information about each battery in the system.
