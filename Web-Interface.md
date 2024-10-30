@@ -75,3 +75,31 @@
     * Audio Notification
 
         * A beep sound is played when a barcode is successfully scanned.
+
+# Battery Status Lifecycle
+The application enforces a logical progression of battery statuses to ensure proper battery management.
+
+1. Charging
+
+    * Initial status when a battery is added.
+    * Transitions to Cooldown To Robot after scanning.
+2. Cooldown To Robot
+
+    * Cooldown period after charging before the battery can be used.
+    * Automatically transitions to Ready for ROBOT after the cooldown duration.
+3. Ready for ROBOT
+
+    * Battery is ready to be used in the robot.
+    * Transitions to In Use after scanning.
+4. In Use
+
+    * Battery is currently in use.
+    * Transitions to Cooldown To Charge after scanning.
+5. Cooldown To Charge
+
+    * Cooldown period after use before the battery can be charged again.
+    * Automatically transitions to Ready for CHARGING after the cooldown duration.
+6. Ready for CHARGING
+
+    * Battery is ready to be charged.
+    * Transitions back to Charging after scanning.
