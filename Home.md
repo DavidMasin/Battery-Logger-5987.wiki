@@ -50,3 +50,20 @@ The application can be configured through the web interface or by modifying vari
     * **Default:** 600 seconds (10 minutes)
     * **Purpose:** Enforce a cooldown period after charging or usage before the battery can be moved to the next status.
     * Can be changed via the web interface under **Settings**.
+* Camera Settings
+
+    * The camera is set to a resolution of **320x240** pixels.
+    * Modify `cap.set(cv2.CAP_PROP_FRAME_WIDTH, 320)` and `cap.set(cv2.CAP_PROP_FRAME_HEIGHT, 240)` in `main.py` to change the resolution.
+
+## Usage
+Running the Application
+Start the Flask Application
+
+* Run the main.py script:
+
+`python main.py`
+
+* Access the Web Interface:
+
+Open your web browser and navigate to `http://localhost:5000` or `http://0.0.0.0:5000` depending on your network configuration.
+
